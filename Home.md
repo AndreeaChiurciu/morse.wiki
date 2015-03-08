@@ -4,7 +4,7 @@ Equipe:
 * Andreea Chiurciu
 * ...
 
-Le plan de deovir: #15
+Le plan de deovir: [https://github.com/AndreeaChiurciu/morse/issues/15]
 
 
 
